@@ -38,17 +38,17 @@ and geographical trends.
 Initial project setup completed.
 Dataset collection and analysis are pending.
 
-### 26 November 2026 – Development Update
+### 12 December 2026 – Development Update
 
-- Reviewed the GeoPulse project overview and objectives.
-- Verified that the Git working tree is clean.
-- Confirmed that the local main branch is synchronized with the GitHub repository.
-- Reviewed the planned dataset collection and preprocessing activities.
-- Organized the next development tasks for retail footfall and customer mobility analysis.
-- Planned the implementation of data visualization and interactive dashboards.
+- Reviewed the GeoPulse project structure.
+- Reviewed project objectives and development workflow.
+- Organized upcoming dataset collection and preprocessing tasks.
+- Planned exploratory data analysis (EDA).
+- Planned visualizations for retail footfall and peak visiting hours.
+- Reviewed requirements for interactive dashboard development.
 
 **Next Steps:**
-- Collect a suitable retail mobility dataset.
+- Collect a retail mobility dataset.
 - Perform data cleaning and preprocessing.
-- Start exploratory data analysis (EDA).
-- Develop visualizations for customer footfall patterns.
+- Begin exploratory data analysis.
+- Develop interactive visualizations.
